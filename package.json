@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-rewuu",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n nodes for Rewuu Feedback Forms: make and read feedback forms, read conversations and withdrawals, and start workflows from Rewuu webhook events.",
 	"license": "MIT",
 	"homepage": "https://rewuu.com",
@@ -18,7 +18,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/madashti23/n8n-nodes-rewuu.git"
+		"url": "git+https://github.com/madashti23/n8n-nodes-rewuu.git"
 	},
 	"bugs": {
 		"url": "https://github.com/madashti23/n8n-nodes-rewuu/issues"
