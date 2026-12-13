@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-rewuu.rewuu",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://rewuu.com/docs/api" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://rewuu.com/docs/api" }
+		]
+	}
+}

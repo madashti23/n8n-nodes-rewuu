@@ -1,0 +1,64 @@
+{
+	"name": "n8n-nodes-rewuu",
+	"version": "0.1.0",
+	"description": "n8n nodes for Rewuu Feedback Forms: make and read feedback forms, read conversations and withdrawals, and start workflows from Rewuu webhook events.",
+	"license": "MIT",
+	"homepage": "https://github.com/madashti23/n8n-nodes-rewuu#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"rewuu",
+		"feedback",
+		"feedback forms",
+		"customer feedback",
+		"ai customer feedback software"
+	],
+	"author": {
+		"name": "Rewuu",
+		"email": "madashti23@gmail.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/madashti23/n8n-nodes-rewuu.git"
+	},
+	"bugs": {
+		"url": "https://github.com/madashti23/n8n-nodes-rewuu/issues"
+	},
+	"engines": {
+		"node": ">=20"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "npm run build && node --test test/",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/RewuuApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Rewuu/Rewuu.node.js",
+			"dist/nodes/Rewuu/RewuuTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.5.5",
+		"eslint": "9.32.0",
+		"n8n-workflow": "^3.5.3",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
