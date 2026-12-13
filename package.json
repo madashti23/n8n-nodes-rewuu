@@ -3,7 +3,7 @@
 	"version": "0.1.0",
 	"description": "n8n nodes for Rewuu Feedback Forms: make and read feedback forms, read conversations and withdrawals, and start workflows from Rewuu webhook events.",
 	"license": "MIT",
-	"homepage": "https://github.com/madashti23/n8n-nodes-rewuu#readme",
+	"homepage": "https://rewuu.com",
 	"keywords": [
 		"n8n-community-node-package",
 		"rewuu",
@@ -37,7 +37,8 @@
 		"prepublishOnly": "n8n-node prerelease"
 	},
 	"files": [
-		"dist"
+		"dist",
+		"CHANGELOG.md"
 	],
 	"n8n": {
 		"n8nNodesApiVersion": 1,
